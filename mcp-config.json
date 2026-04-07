@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "convert-to-md": {
+      "command": "node",
+      "args": ["C:/Users/kalan/source/kae36/convert-to-md/dist/index.js"]
+    }
+  }
+}

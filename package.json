@@ -1,0 +1,25 @@
+{
+  "name": "convert-to-md",
+  "version": "1.0.0",
+  "description": "MCP server to convert Word documents (.doc, .docx) to Markdown",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@opendocsg/pdf2md": "^0.2.5",
+    "mammoth": "^1.8.0",
+    "turndown": "^7.2.0",
+    "turndown-plugin-gfm": "^1.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "@types/turndown": "^5.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
